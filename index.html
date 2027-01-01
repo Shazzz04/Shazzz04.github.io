@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaza Faizer | Full-stack software developer</title>
+<meta name="description" content="Portfolio of Shaza Faizer, a full-stack software developer in Sri Lanka working on payments, secure login, WhatsApp integrations, dashboards and learning platforms.">
+<meta property="og:title" content="Shaza Faizer | Full-stack software developer">
+<meta property="og:description" content="Payments, secure login, WhatsApp integrations, dashboards and learning platforms.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --blush:#FFF4F8; --petal:#FFC2D6; --orchid:#F3CFEA; --lilac:#E6D8FA; --peach:#FFDDD1;
+  --rose:#B02A68; --plum:#4A1238; --body:#5E3350; --white:#fff;
+  --display:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--blush);color:var(--body);font:1.0625rem/1.65 var(--sans)}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+h1,h2,h3{color:var(--plum);font-family:var(--display);line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem)}
+h3{font-size:1.4rem}
+p{margin:0;max-width:62ch}
+a{color:var(--rose);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+
+/* Hero with a scalloped hem */
+.hero{background:linear-gradient(125deg,#FFC2D6,#F7B5DB 55%,#D9C2F5);position:relative;padding-bottom:72px}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px;height:24px;
+  background:radial-gradient(circle at 24px 24px,var(--blush) 23px,transparent 24px) repeat-x 0 0/48px 24px}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;padding-block:24px}
+nav a{color:var(--plum);font-weight:600;text-decoration:none;padding-block:6px}
+nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,32vw,360px);gap:40px;align-items:center;padding-block:clamp(32px,7vw,80px)}
+h1{font-size:clamp(2.9rem,9vw,5.9rem);letter-spacing:-.02em}
+.role{font-size:clamp(1.2rem,2.6vw,1.6rem);font-weight:600;color:#7D1645;margin-block:14px 18px}
+.intro p:not(.role){color:var(--plum);font-size:1.125rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--plum);color:var(--white)}
+.btn:hover{background:var(--rose)}
+.btn.soft{background:var(--white);color:var(--plum)}
+.btn.soft:hover{background:var(--blush)}
+.photo{width:100%;height:auto;border-radius:28px;border:8px solid var(--white)}
+
+section{padding-block:clamp(56px,9vw,104px)}
+.lead{margin-top:16px;font-size:1.125rem}
+
+/* One family's journey through the platform */
+.journey{list-style:none;margin:48px 0 0;padding:0;counter-reset:s}
+.journey li{counter-increment:s;display:grid;grid-template-columns:64px minmax(0,5fr) minmax(0,7fr);gap:8px 28px;padding-block:28px;border-top:2px solid var(--petal)}
+.journey li::before{content:counter(s);font:700 1.5rem/52px var(--display);width:52px;height:52px;border-radius:50%;text-align:center;background:var(--tone);color:var(--plum)}
+.journey h3{padding-top:10px}
+.journey p{padding-top:10px}
+
+.band{background:var(--plum)}
+.band h2,.band h3{color:var(--white)}
+.band p,.band li{color:#F6DCE9}
+.band a{color:#FFC2D6}
+.projects{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 32px;margin-top:44px}
+.projects article{grid-column:span 6}
+.projects .main{grid-column:1/-1;background:var(--lilac);border-radius:28px;padding:clamp(24px,4vw,44px)}
+.projects .main h3{color:var(--plum);font-size:clamp(1.5rem,3vw,2.1rem)}
+.projects .main p{color:var(--plum)}
+.projects p{margin-top:10px}
+.tech{font-size:.95rem;font-weight:600}
+
+.skills{margin:40px 0 0;display:grid;gap:22px}
+.skills div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 24px;align-items:baseline}
+.skills dt{font-weight:700;color:var(--plum)}
+.skills dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:var(--tone);color:var(--plum);padding:5px 15px;border-radius:999px;font-weight:600;font-size:.95rem}
+
+.path{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:40px}
+.path .when{font-weight:600;color:var(--rose);margin-bottom:4px}
+.path p+p{margin-top:8px}
+.soft-bg{background:#FFE6EF}
+
+footer{background:var(--petal);padding-block:clamp(48px,8vw,88px)}
+footer p{color:var(--plum);margin-top:12px}
+
+@media (max-width:720px){
+  .intro{grid-template-columns:1fr}
+  .photo{max-width:280px}
+  .journey li{grid-template-columns:52px minmax(0,1fr)}
+  .journey p{grid-column:2;padding-top:0}
+  .projects article{grid-column:1/-1}
+  .skills div,.path{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav>
+    <div class="intro">
+      <div>
+        <h1>Shaza Faizer</h1>
+        <p class="role">Full-stack software developer</p>
+        <p>I build web platforms end to end, from the first screen to the payment, the report and the release. Right now I work on a learning platform for schools, students and parents.</p>
+        <div class="actions"><a class="btn" href="#work">See my work</a><a class="btn soft" href="https://www.linkedin.com/in/shaza-faizer-bb5abb2b4">LinkedIn</a></div>
+      </div>
+      <img class="photo" src="graduation.png" width="450" height="393" alt="Shaza in a graduation cap and gown, holding flowers">
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>One family, six things I built</h2>
+  <p class="lead">My current work is private, so I can't link to the code. Instead, follow a family through the platform. Each step is something I have worked on.</p>
+  <ol class="journey">
+    <li style="--tone:var(--petal)"><h3>They find the website</h3><p>Landing pages, search optimisation, a sitemap and structured data. Google Analytics 4 follows the path from sign-up to purchase, with a cookie choice for visitors.</p></li>
+    <li style="--tone:var(--lilac)"><h3>They create an account safely</h3><p>Google Sign-In, email verification and role-based access. Login protection includes rate limits, strong password rules and security headers.</p></li>
+    <li style="--tone:var(--peach)"><h3>They pay</h3><p>Payment gateway checkout with subscriptions, renewals and clear messages when a card is refused. A scheduled job settles payments that get stuck.</p></li>
+    <li style="--tone:var(--orchid)"><h3>The student learns</h3><p>Learning management features: adaptive quizzes, study maps, video lessons, rewards, and focus areas that point to the next topic to practise.</p></li>
+    <li style="--tone:var(--petal)"><h3>The parent hears about it</h3><p>Weekly reports by email and WhatsApp, sent through Meta's WhatsApp Cloud API with delivery tracking, replies and parent consent. Parents can also book a tutoring session.</p></li>
+    <li style="--tone:var(--lilac)"><h3>The school sees the full picture</h3><p>Dashboards for teachers, school admins and owners covering progress, quizzes, billing and logins, with Excel imports and PDF reports.</p></li>
+  </ol>
+</div></section>
+
+<section id="projects" class="band"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="projects">
+    <article class="main"><h3>Intelligent Task Prioritization System</h3><p>My final year research project. It helps university students decide what to work on first by scoring each task on importance, urgency and effort. I designed the decision model, built the app and evaluated it with student participants.</p><p class="tech">React, Django REST Framework, SQLite, Selenium</p></article>
+    <article><h3><a href="https://github.com/Shazzz04/qa-portfolio">QA Testing Portfolio</a></h3><p>A test plan, bug reports, regression checklists, 19 Postman API test cases and automated login, cart and checkout flows.</p><p class="tech">Python, Selenium, Postman</p></article>
+    <article><h3><a href="https://github.com/Shazzz04/User-Management-REST-API">User Management REST API</a></h3><p>A small API for creating, reading, updating and deleting users, with a clear REST structure.</p><p class="tech">Node.js, Express</p></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div style="--tone:var(--petal)"><dt>Languages</dt><dd><span>TypeScript</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>SQL</span></dd></div>
+    <div style="--tone:var(--lilac)"><dt>Frontend and mobile</dt><dd><span>React</span><span>Next.js</span><span>Flutter</span><span>HTML and CSS</span></dd></div>
+    <div style="--tone:var(--peach)"><dt>Backend and data</dt><dd><span>Laravel</span><span>Node.js</span><span>Django</span><span>REST APIs</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span></dd></div>
+    <div style="--tone:var(--orchid)"><dt>Integrations</dt><dd><span>Payment gateways</span><span>WhatsApp Cloud API</span><span>Google Sign-In</span><span>Google Analytics 4</span></dd></div>
+    <div style="--tone:var(--petal)"><dt>Testing and delivery</dt><dd><span>Selenium</span><span>Postman</span><span>Docker</span><span>Azure</span><span>GitHub Actions</span><span>Jira</span><span>Figma</span></dd></div>
+  </dl>
+</div></section>
+
+<section id="path" class="soft-bg"><div class="wrap">
+  <h2>Experience and education</h2>
+  <div class="path">
+    <div><p class="when">2026 to present</p><h3>Software Developer</h3><p>Education technology company. Full-stack features across frontend, backend, database, integrations, testing and release.</p></div>
+    <div><p class="when">February 2024 to February 2026</p><h3>Process Associate, HCLTech</h3><p>Resolved client technical and service requests against agreed service levels, and worked across teams to fix operational issues.</p></div>
+    <div><p class="when">Education</p><h3>BSc (Hons) Software Engineering</h3><p>Edge Hill University. Graduated with First Class Honours and named Best Performer.</p></div>
+    <div><p class="when">Certifications</p><h3>Azure AI, agile and business analysis</h3><p>Microsoft Azure AI Essentials, Career Essentials in Business Analysis, Agile Foundations, Scrum: The Basics, Introduction to Jira.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>LinkedIn is the best place to reach me. I'm based in Sri Lanka.</p>
+  <div class="actions"><a class="btn" href="https://www.linkedin.com/in/shaza-faizer-bb5abb2b4">Message me on LinkedIn</a><a class="btn soft" href="https://github.com/Shazzz04">GitHub</a></div>
+</div></footer>
+</body>
+</html>
